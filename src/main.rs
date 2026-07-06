@@ -21,11 +21,31 @@ fn App() -> Element {
 #[component]
 pub fn Hero() -> Element {
     rsx! {
-        h1{"WikTok!"}
-        div { class: "container",
-        section {  },
-        section {  },
-        section {  },
+        div { "header",
+            h1{"WikTok!"}
+        }
+        div{
+            class: "container, scroll-smooth",
+            for i in 0..10 {
+                Aritcle {
+                    title: "Title #{i}" ,
+                    content: "content"
+                }
+            }
+            div{"placeholder"}
+        }
+        div { class: "footer" ,
+            h1{"WikTok!"}
+        }
+    }
+}
+
+#[component]
+pub fn Aritcle(title: String, content: String) -> Element {
+    rsx! {
+        section {
+            h2 { "{title}"}
+            p { "{content}"}
         }
     }
 }

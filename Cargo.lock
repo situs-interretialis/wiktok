@@ -5740,6 +5740,7 @@ name = "wiktok"
 version = "0.1.0"
 dependencies = [
  "dioxus",
+ "web-sys",
 ]
 
 [[package]]
