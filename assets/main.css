@@ -1,9 +1,11 @@
 /* App-wide styling */
-html {
+html,
+body {
     font-size: 1rem;
     background-color: #090909;
-    scroll-snap-type: y mandatory;
     margin: 0;
+    height: 100vh;
+    overflow: hidden;
 }
 
 h1 {
@@ -11,7 +13,7 @@ h1 {
     text-align: center;
 }
 
-h2{
+h2 {
     font-size: 2rem;
 }
 
@@ -21,18 +23,20 @@ h2{
     left: 0;
     right: 0;
     height: 50px;
+    z-index: 2;
 }
 
 .header {
-    position: relative;
-
-    z-index: -1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
 }
 
 .container {
-    overflow-y: scroll;
-    scroll-snap-type: mandatory;
-    scroll-snap-points-y: repeat(3rem);
+    height: 100vh;
+    overflow-y: auto;
     scroll-snap-type: y mandatory;
     position: relative;
     z-index: 1;
