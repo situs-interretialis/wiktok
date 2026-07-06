@@ -1,46 +1,33 @@
 /* App-wide styling */
+html {
+    overflow: hidden;
+    height: 100vh;
+}
+
 body {
     background-color: #0f1116;
     color: #ffffff;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin: 20px;
-}
-
-#hero {
+    font-size: 20px;
     margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    overflow: scroll;
+    height: 100vh;
+    scroll-snap-type: y mandatory;
 }
 
-#links {
-    width: 400px;
-    text-align: left;
-    font-size: x-large;
-    color: white;
-    display: flex;
-    flex-direction: column;
+h1 {
+    text-align: center;
 }
 
-#links a {
-    color: white;
-    text-decoration: none;
-    margin-top: 20px;
-    margin: 10px 0px;
-    border: white 1px solid;
-    border-radius: 5px;
-    padding: 10px;
+section {
+    height: 100vh;
+    scroll-snap-align: start;
 }
 
-#links a:hover {
-    background-color: #1f1f1f;
-    cursor: pointer;
+section:nth-of-type(even) {
+    background: #8cb11c;
 }
 
-#header {
-    max-width: 1200px;
+section:nth-of-type(odd) {
+    background: #147c85;
 }
-
-
-
